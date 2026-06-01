@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Awareness Bot</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>🛡️ Phishing Awareness Bot</h1>
+                <p class="subtitle">Test your ability to identify phishing attempts and learn how to stay safe online</p>
+            </div>
+        </header>
+
+        <nav class="tabs">
+            <button class="tab-btn active" data-tab="quiz">Quiz</button>
+            <button class="tab-btn" data-tab="education">Learn</button>
+            <button class="tab-btn" data-tab="stats">Statistics</button>
+        </nav>
+
+        <!-- Quiz Tab -->
+        <div id="quiz-tab" class="tab-content active">
+            <div class="quiz-container">
+                <div id="quiz-intro" class="quiz-intro">
+                    <h2>Test Your Phishing Detection Skills</h2>
+                    <p>You'll be shown various emails. Determine if each one is a phishing attempt or legitimate.</p>
+                    <button id="start-quiz-btn" class="btn btn-primary">Start Quiz</button>
+                </div>
+
+                <div id="quiz-content" class="quiz-content hidden">
+                    <div class="quiz-header">
+                        <div class="progress-bar">
+                            <div id="progress-fill" class="progress-fill"></div>
+                        </div>
+                        <div class="quiz-info">
+                            <span id="quiz-number">Question 1</span>
+                            <span id="score">Score: 0/0</span>
+                        </div>
+                    </div>
+
+                    <div id="email-display" class="email-display">
+                        <!-- Email content will be inserted here -->
+                    </div>
+
+                    <div class="quiz-actions">
+                        <button id="phishing-btn" class="btn btn-danger">🚨 Phishing</button>
+                        <button id="legitimate-btn" class="btn btn-success">✅ Legitimate</button>
+                    </div>
+
+                    <div id="feedback" class="feedback hidden">
+                        <div id="feedback-content"></div>
+                        <button id="next-btn" class="btn btn-primary">Next Question</button>
+                    </div>
+                </div>
+
+                <div id="quiz-results" class="quiz-results hidden">
+                    <h2>Quiz Complete! 🎉</h2>
+                    <div class="results-stats">
+                        <div class="stat-card">
+                            <div class="stat-value" id="final-score">0%</div>
+                            <div class="stat-label">Score</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value" id="correct-answers">0</div>
+                            <div class="stat-label">Correct</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value" id="total-questions">0</div>
+                            <div class="stat-label">Total</div>
+                        </div>
+                    </div>
+                    <button id="restart-quiz-btn" class="btn btn-primary">Take Quiz Again</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Education Tab -->
+        <div id="education-tab" class="tab-content">
+            <div class="education-container">
+                <h2>Learn About Phishing</h2>
+                <div id="education-content" class="education-content">
+                    <!-- Educational content will be inserted here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Statistics Tab -->
+        <div id="stats-tab" class="tab-content">
+            <div class="stats-container">
+                <h2>Your Statistics</h2>
+                <div id="stats-content" class="stats-content">
+                    <div class="stat-item">
+                        <span class="stat-label">Quizzes Completed:</span>
+                        <span id="quizzes-completed" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Average Score:</span>
+                        <span id="average-score" class="stat-value">0%</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Best Score:</span>
+                        <span id="best-score" class="stat-value">0%</span>
+                    </div>
+                    <button id="reset-stats-btn" class="btn btn-secondary">Reset Statistics</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
